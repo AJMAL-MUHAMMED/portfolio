@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammed Ajmal KT | Senior Full Stack Developer</title>
+<meta name="description" content="Senior full stack developer building fintech, real-time and business platforms with React, Next.js, Node.js, MongoDB and AWS.">
+<meta property="og:title" content="Muhammed Ajmal KT | Senior Full Stack Developer">
+<meta property="og:description" content="Fintech and real-time web platforms, from database to deployment.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111113'/%3E%3Cpath d='M12 50 27 14h10l15 36M22 38h20' fill='none' stroke='%23ffffff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;600&family=Geist:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #fdfdfd; --text: #111113; --soft: #63636b; --line: #e6e6e9; --fill: #f3f3f5; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; color-scheme: light; }
+body { background: var(--bg); color: var(--text); font: 17px/1.65 Geist, system-ui, sans-serif; overflow-x: clip; }
+.wrap { max-width: 1080px; margin: auto; padding: 0 24px; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-color: #b5b5bc; }
+a:hover { text-decoration-color: var(--text); }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-radius: 4px; }
+.soft { color: var(--soft); }
+.top { position: sticky; top: 0; z-index: 2; background: rgb(253 253 253 / .88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0 24px; padding-block: 10px; font-size: 15px; }
+.top a { text-decoration: none; padding: 8px 0; color: var(--soft); }
+.top a:hover { color: var(--text); }
+.top .logo { font: 600 17px "Geist Mono", monospace; color: var(--text); }
+nav, .social { display: flex; gap: 0 28px; }
+.hero { position: relative; display: grid; align-content: center; min-height: calc(100svh - 62px); padding: 72px 0 96px; }
+.hero::before, .hero::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(50px); background: #ebebee; }
+.hero::before { width: 380px; height: 380px; left: 18%; top: 14%; }
+.hero::after { width: 240px; height: 240px; left: 58%; bottom: 14%; }
+.tag { justify-self: start; font: 14px "Geist Mono", monospace; color: var(--soft); background: var(--fill); border-radius: 99px; padding: 6px 14px; }
+h1 { font-size: clamp(2.7rem, 8vw, 5rem); line-height: 1.02; letter-spacing: -.045em; font-weight: 700; margin: 22px 0 28px; }
+h1 span { display: block; color: #74747c; }
+.hero p { font-size: 1.2rem; max-width: 33em; color: var(--soft); }
+.hero strong { color: var(--text); font-weight: 600; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+.buttons a { padding: 11px 26px; border: 1px solid #d9d9de; border-radius: 99px; font-weight: 500; font-size: 16px; text-decoration: none; background: #fff; transition: background .15s, border-color .15s; }
+.buttons a:hover { border-color: var(--text); }
+.buttons a:first-child { background: var(--text); border-color: var(--text); color: #fff; }
+.buttons a:first-child:hover { background: #3a3a40; }
+section { border-top: 1px solid var(--line); padding: 88px 0; }
+h2 { font-size: 2.4rem; line-height: 1.1; letter-spacing: -.035em; margin-bottom: 36px; }
+h3 { font-size: 1.3rem; line-height: 1.3; letter-spacing: -.015em; }
+.lead { font-size: 1.35rem; line-height: 1.5; max-width: 34em; margin-bottom: 44px; }
+dl { display: grid; grid-template-columns: 200px 1fr; gap: 14px 24px; }
+dt { font-weight: 600; }
+dd { color: var(--soft); overflow-wrap: anywhere; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.card { background: var(--fill); border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 8px; }
+.card:first-child { grid-column: 1 / -1; background: var(--text); color: #fff; padding: 40px; }
+.card:last-child:nth-child(even) { grid-column: 1 / -1; }
+.card:first-child h3 { font-size: 2rem; }
+.card:first-child .soft { color: #b9b9c1; }
+.card .soft { margin-top: auto; padding-top: 14px; font-size: 15px; }
+.job { display: grid; grid-template-columns: 200px 1fr; gap: 6px 24px; }
+.job + .job { margin-top: 44px; }
+ul { padding-left: 20px; margin-top: 10px; }
+li::marker { color: #9a9aa2; }
+@media (max-width: 700px) {
+  .top nav { order: 3; width: 100%; justify-content: space-between; gap: 12px; }
+  .hero { min-height: 0; padding: 72px 0; }
+  .hero::before { width: 240px; height: 240px; left: 8%; }
+  .hero::after { width: 130px; height: 130px; left: auto; right: 0; }
+  section { padding: 60px 0; }
+  .cards, dl, .job { grid-template-columns: 1fr; }
+  dl { gap: 0; } dd { margin-bottom: 14px; }
+  .card:first-child { padding: 28px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <a class="logo" href="#top">AJMAL.KT</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="social">
+    <a href="https://github.com/ajmal-muhammed">GitHub</a>
+    <a href="https://www.linkedin.com/in/muhammed-ajmal-kt">LinkedIn</a>
+  </div>
+</div></div>
+
+<main class="wrap" id="top">
+<div class="hero">
+  <p class="tag" style="font-size:14px;color:var(--soft)">Senior Full Stack Developer</p>
+  <h1>Fintech platforms, <span>built end to end.</span></h1>
+  <p>Hi, I'm <strong>Muhammed Ajmal KT</strong>. I build real-time web applications with React, Next.js, Node.js, MongoDB and AWS, from the database to deployment. I also use AI/LLM tools like Claude and Cursor in my daily work.</p>
+  <div class="buttons">
+    <a href="#projects">View projects</a>
+    <a href="MUHAMMED_AJMAL_KT.pdf" download>Download CV</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2>About</h2>
+  <p class="lead">I have 4+ years of experience building bullion trading, ticketing and business systems. I'm open to roles in Dubai and the UAE, with one month's notice.</p>
+  <dl>
+    <dt>Frontend</dt><dd>React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux, Zustand</dd>
+    <dt>Backend</dt><dd>Node.js, Express.js, REST APIs, JWT, Socket.IO, WebSocket</dd>
+    <dt>Database</dt><dd>MongoDB, Mongoose, MySQL, Redis</dd>
+    <dt>Cloud</dt><dd>AWS (EC2, S3, Amplify, CloudFront, Route 53), Cloudflare, Nginx, PM2, CI/CD</dd>
+    <dt>Integrations</dt><dd>Razorpay, Stripe, TradingView, NFC and RFID, Flutter app APIs</dd>
+    <dt>AI/LLM tools</dt><dd>Claude, Cursor</dd>
+  </dl>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="cards">
+  <article class="card">
+    <h3>BullionStats</h3>
+    <p>Live gold, silver, platinum and palladium rates, with real-time bid and ask prices and TradingView charts.</p>
+    <p class="soft">React.js, Node.js, MongoDB, Socket.IO, AWS</p>
+  </article>
+  <article class="card">
+    <h3>FinLayer</h3>
+    <p>Bullion management platform for financial operations, inventory and daily workflows.</p>
+    <p class="soft">React.js, TypeScript, Node.js, MongoDB, AWS S3</p>
+  </article>
+  <article class="card">
+    <h3>Carzo</h3>
+    <p>Car selling platform in Kerala. Owners book a free valuation and doorstep inspection, then get an offer through a dealer network. Includes PDF documents and cloud file storage.</p>
+    <p><a href="https://carzoindia.com">carzoindia.com</a></p>
+    <p class="soft">React.js, Node.js, MongoDB, AWS S3, Playwright</p>
+  </article>
+  <article class="card">
+    <h3>RAK Gold</h3>
+    <p>Online gold store in Dubai with a live 24K gold rate, bullion products, cart, storage solutions, market news and mobile apps.</p>
+    <p><a href="https://rakgolds.ae">rakgolds.ae</a></p>
+  </article>
+  <article class="card">
+    <h3>Xellar FX</h3>
+    <p>Brokerage platform with a trader mobile app, vendor admin panel and API. Covers KYC, crypto and fiat deposits, withdrawals, wallets and referrals.</p>
+    <p class="soft">TypeScript, Node.js, Express, MongoDB, Redis, Socket.IO, NOWPayments, React, Flutter</p>
+  </article>
+  <article class="card">
+    <h3>STA Gold</h3>
+    <p>Bullion store in English and Arabic for the UAE. Customers can buy at live prices, store metal in a vault, resell it or request delivery.</p>
+    <p><a href="https://app.sta-gold.com">app.sta-gold.com</a></p>
+    <p class="soft">Next.js, TypeScript, Express, MongoDB, Botim Money, Puppeteer</p>
+  </article>
+  <article class="card">
+    <h3>Sky Vault Jewellery</h3>
+    <p>Multi-store jewellery platform with a storefront, store admin and master panel. Includes live metal pricing, Stripe payments and Arabic support.</p>
+    <p><a href="https://skyvaults.ae">skyvaults.ae</a></p>
+    <p class="soft">Next.js, TypeScript, Express, MongoDB, Redis, Stripe, AWS S3</p>
+  </article>
+  <article class="card">
+    <h3>Rafmoh Bullion Trading</h3>
+    <p>Bullion store with live gold and silver prices, cart, checkout and an admin panel for products, orders and price control.</p>
+    <p><a href="https://rafmohbulliontrading.com">rafmohbulliontrading.com</a></p>
+    <p class="soft">Next.js, TypeScript, Node.js, Express, MongoDB, Tailwind CSS</p>
+  </article>
+  <article class="card">
+    <h3>Inventory Engine for MAH Gold</h3>
+    <p>Precious metals inventory and trade management with real-time pricing, purchase and sales orders, and PDF and Excel reports.</p>
+    <p class="soft">Next.js, TypeScript, Express, MongoDB, Redis, BullMQ, Socket.IO</p>
+  </article>
+  <article class="card">
+    <h3>Football Tournament Ticketing</h3>
+    <p>Covers every step from online and box office sales to stadium entry. Includes Razorpay and UPI payments, PDF tickets, seat locks that prevent double booking, and gate checks with signed QR codes and NFC cards.</p>
+    <p class="soft">React.js, Node.js, MongoDB, Redis, Razorpay, UPI, NFC/RFID, Flutter app APIs</p>
+  </article>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience and education</h2>
+  <div class="job">
+    <p class="soft">Dec 2025 – Present</p>
+    <div>
+      <h3>Senior MERN Stack Developer</h3>
+      <p class="soft">Artifitia Solutions LLP, Kozhikode</p>
+    <ul>
+      <li>Manage full stack applications from database design to production release.</li>
+      <li>Build live price and trade features with Socket.IO and Redis.</li>
+      <li>Manage AWS infrastructure, servers, domains and deployments.</li>
+    </ul>
+    </div>
+  </div>
+  <div class="job">
+    <p class="soft">Jan 2023 – Dec 2025</p>
+    <div>
+      <h3>MERN Stack Developer</h3>
+      <p class="soft">Artifitia Solutions LLP, Kozhikode</p>
+    <ul>
+      <li>Built fintech, POS, CRM and e-commerce applications.</li>
+      <li>Designed REST APIs and integrated payment, messaging and trading services.</li>
+    </ul>
+    </div>
+  </div>
+  <div class="job">
+    <p class="soft">May 2022 – Dec 2022</p>
+    <div>
+      <h3>MERN Stack Developer, training and internship</h3>
+      <p class="soft">Brototype, Kozhikode</p>
+    </div>
+  </div>
+  <div class="job">
+    <p class="soft">Apr 2017 – May 2020</p>
+    <div>
+      <h3>Bachelor of Arts</h3>
+      <p class="soft">Calicut University</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <dl>
+    <dt>Email</dt><dd><a href="mailto:ajmalktl313@gmail.com">ajmalktl313@gmail.com</a></dd>
+    <dt>WhatsApp</dt><dd><a href="https://wa.me/918113928182">+91 8113 928182</a></dd>
+    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/muhammed-ajmal-kt">linkedin.com/in/muhammed-ajmal-kt</a></dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/ajmal-muhammed">github.com/ajmal-muhammed</a></dd>
+    <dt>Location</dt><dd>Kozhikode, Kerala, India</dd>
+  </dl>
+</section>
+</main>
+
+</body>
+</html>
